@@ -1,5 +1,7 @@
 # 阅融 Legafuse
 
+> ⚠️ **本仓库为补档（备份）仓库。** 原仓库 [h166278/legado_FU](https://github.com/h166278/legado_FU) 已删除，且**没有保留任何 fork**，网络上其他地方**也没有留存**（Gitee、镜像、Wayback Machine 等均无存档）。这是阅融源码在世上仅存的公开副本，历史已不可恢复。
+
 > 集成各版本优点的开源阅读器 — 基于 [legado_NG](https://github.com/joestar817/legado_NG) 演进。
 
 ## 特性
